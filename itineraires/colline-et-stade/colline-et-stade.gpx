@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Foulée" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Colline et stade</name><author><name>Bertrand Y.</name></author></metadata>
+<rte><name>Colline et stade</name>
+<rtept lat="4.380000" lon="18.565000"/>
+<rtept lat="4.383000" lon="18.565500"/>
+<rtept lat="4.386000" lon="18.566200"/>
+<rtept lat="4.388500" lon="18.566000"/>
+<rtept lat="4.390500" lon="18.566800"/>
+<rtept lat="4.390500" lon="18.566800"/>
+<rtept lat="4.388000" lon="18.563000"/>
+<rtept lat="4.385000" lon="18.560000"/>
+<rtept lat="4.381500" lon="18.557500"/>
+<rtept lat="4.379000" lon="18.556000"/>
+<rtept lat="4.379000" lon="18.557351"/>
+<rtept lat="4.379186" lon="18.557305"/>
+<rtept lat="4.379359" lon="18.557170"/>
+<rtept lat="4.379508" lon="18.556956"/>
+<rtept lat="4.379622" lon="18.556676"/>
+<rtept lat="4.379694" lon="18.556350"/>
+<rtept lat="4.379719" lon="18.556000"/>
+<rtept lat="4.379694" lon="18.555650"/>
+<rtept lat="4.379622" lon="18.555324"/>
+<rtept lat="4.379508" lon="18.555044"/>
+<rtept lat="4.379359" lon="18.554830"/>
+<rtept lat="4.379186" lon="18.554695"/>
+<rtept lat="4.379000" lon="18.554649"/>
+<rtept lat="4.378814" lon="18.554695"/>
+<rtept lat="4.378641" lon="18.554830"/>
+<rtept lat="4.378492" lon="18.555044"/>
+<rtept lat="4.378378" lon="18.555324"/>
+<rtept lat="4.378306" lon="18.555650"/>
+<rtept lat="4.378281" lon="18.556000"/>
+<rtept lat="4.378306" lon="18.556350"/>
+<rtept lat="4.378378" lon="18.556676"/>
+<rtept lat="4.378492" lon="18.556956"/>
+<rtept lat="4.378641" lon="18.557170"/>
+<rtept lat="4.378814" lon="18.557305"/>
+<rtept lat="4.379000" lon="18.557351"/>
+</rte>
+</gpx>

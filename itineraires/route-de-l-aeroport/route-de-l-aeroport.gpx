@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Foulée" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Route de l’aéroport</name><author><name>Kirill M.</name></author></metadata>
+<rte><name>Route de l’aéroport</name>
+<rtept lat="4.370000" lon="18.556000"/>
+<rtept lat="4.374500" lon="18.550500"/>
+<rtept lat="4.380000" lon="18.544000"/>
+<rtept lat="4.384500" lon="18.538500"/>
+<rtept lat="4.388000" lon="18.533000"/>
+<rtept lat="4.392000" lon="18.528000"/>
+<rtept lat="4.395000" lon="18.524000"/>
+</rte>
+</gpx>

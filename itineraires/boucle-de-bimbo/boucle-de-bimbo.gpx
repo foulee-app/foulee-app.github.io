@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Foulée" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Boucle de Bimbo</name><author><name>Estelle W.</name></author></metadata>
+<rte><name>Boucle de Bimbo</name>
+<rtept lat="4.340000" lon="18.529207"/>
+<rtept lat="4.341232" lon="18.529098"/>
+<rtept lat="4.342427" lon="18.528773"/>
+<rtept lat="4.343548" lon="18.528242"/>
+<rtept lat="4.344562" lon="18.527521"/>
+<rtept lat="4.345436" lon="18.526633"/>
+<rtept lat="4.346146" lon="18.525604"/>
+<rtept lat="4.346669" lon="18.524465"/>
+<rtept lat="4.346989" lon="18.523252"/>
+<rtept lat="4.347097" lon="18.522000"/>
+<rtept lat="4.346989" lon="18.520748"/>
+<rtept lat="4.346669" lon="18.519535"/>
+<rtept lat="4.346146" lon="18.518396"/>
+<rtept lat="4.345436" lon="18.517367"/>
+<rtept lat="4.344562" lon="18.516479"/>
+<rtept lat="4.343548" lon="18.515758"/>
+<rtept lat="4.342427" lon="18.515227"/>
+<rtept lat="4.341232" lon="18.514902"/>
+<rtept lat="4.340000" lon="18.514793"/>
+<rtept lat="4.338768" lon="18.514902"/>
+<rtept lat="4.337573" lon="18.515227"/>
+<rtept lat="4.336452" lon="18.515758"/>
+<rtept lat="4.335438" lon="18.516479"/>
+<rtept lat="4.334564" lon="18.517367"/>
+<rtept lat="4.333854" lon="18.518396"/>
+<rtept lat="4.333331" lon="18.519535"/>
+<rtept lat="4.333011" lon="18.520748"/>
+<rtept lat="4.332903" lon="18.522000"/>
+<rtept lat="4.333011" lon="18.523252"/>
+<rtept lat="4.333331" lon="18.524465"/>
+<rtept lat="4.333854" lon="18.525604"/>
+<rtept lat="4.334564" lon="18.526633"/>
+<rtept lat="4.335438" lon="18.527521"/>
+<rtept lat="4.336452" lon="18.528242"/>
+<rtept lat="4.337573" lon="18.528773"/>
+<rtept lat="4.338768" lon="18.529098"/>
+<rtept lat="4.340000" lon="18.529207"/>
+</rte>
+</gpx>
